@@ -2,6 +2,9 @@ homepage: "https://101-lab.com"
 documentation: "https://github.com/Stojadin-101/101lab-signal-gtm-template#readme"
 versions:
   # The SHA is the commit that contains the template.tpl version to publish.
+  - sha: 640c6fc97520a886c39b7a3d97fbc3b9e2a234b2
+    changeNotes: |2
+      101lab Signal 2.1.1: template interface in English (labels, help texts and description). Settings and behaviour are unchanged.
   - sha: 4a6d6db0aa9df1e5961f8e2499a35ede6f48deb2
     changeNotes: |2
       101lab Signal 2.1.0: banner in French or English, "Manage cookies" button on the privacy policy page to change or withdraw consent, "Reject all" in the preferences panel.
