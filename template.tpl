@@ -37,6 +37,7 @@ ___TEMPLATE_PARAMETERS___
     "name": "privacyPolicyUrl",
     "displayName": "URL de la politique de confidentialité",
     "simpleValueType": true,
+    "help": "Page du site, ex. /politique-de-confidentialite/. Un bouton « Gérer mes cookies » s'affiche sur cette page, et seulement sur elle (voir l'option « Permettre au visiteur de modifier son choix »).",
     "valueValidators": [
       {
         "type": "NON_EMPTY"
@@ -99,6 +100,59 @@ ___TEMPLATE_PARAMETERS___
         "checkboxText": "Activer url_passthrough (transmet gclid/dclid dans les URL sans cookie)",
         "simpleValueType": true,
         "defaultValue": false
+      },
+      {
+        "type": "CHECKBOX",
+        "name": "allowChange",
+        "checkboxText": "Permettre au visiteur de modifier son choix",
+        "simpleValueType": true,
+        "defaultValue": true,
+        "help": "Affiche un bouton « Gérer mes cookies » en bas de la page de politique de confidentialité, sans rien ajouter au site. Facultatif : un lien vers #101lab-signal, placé où vous voulez (ex. pied de page), ouvre les mêmes préférences. Le script est chargé sur toutes les pages, même quand un choix est mémorisé. Option décochée : ni bouton, ni lien actif après le choix."
+      },
+      {
+        "type": "SELECT",
+        "name": "widgetPosition",
+        "displayName": "Position du bouton « Gérer mes cookies »",
+        "macrosInSelect": false,
+        "selectItems": [
+          {
+            "value": "left",
+            "displayValue": "En bas à gauche"
+          },
+          {
+            "value": "right",
+            "displayValue": "En bas à droite"
+          }
+        ],
+        "simpleValueType": true,
+        "defaultValue": "left",
+        "enablingConditions": [
+          {
+            "paramName": "allowChange",
+            "paramValue": true,
+            "type": "EQUALS"
+          }
+        ]
+      },
+      {
+        "type": "TEXT",
+        "name": "widgetMobileBottom",
+        "displayName": "Distance du bouton au bas de l'écran sur mobile (px)",
+        "simpleValueType": true,
+        "defaultValue": 16,
+        "help": "À augmenter si le site affiche une barre fixe en bas de l'écran sur mobile (ex. 90).",
+        "valueValidators": [
+          {
+            "type": "NON_NEGATIVE_NUMBER"
+          }
+        ],
+        "enablingConditions": [
+          {
+            "paramName": "allowChange",
+            "paramValue": true,
+            "type": "EQUALS"
+          }
+        ]
       }
     ]
   },
@@ -222,10 +276,33 @@ ___TEMPLATE_PARAMETERS___
   {
     "type": "GROUP",
     "name": "textsGroup",
-    "displayName": "Textes principaux",
+    "displayName": "Langue et textes principaux",
     "groupStyle": "ZIPPY_CLOSED",
-    "help": "Champs vides = textes par défaut. Les autres textes se modifient via la configuration avancée.",
+    "help": "Champs de texte vides = textes par défaut de la langue affichée. Un texte saisi ici s'affiche dans toutes les langues. Pour un texte par langue : objet « translations » de la configuration avancée.",
     "subParams": [
+      {
+        "type": "SELECT",
+        "name": "language",
+        "displayName": "Langue du bandeau",
+        "macrosInSelect": false,
+        "selectItems": [
+          {
+            "value": "auto",
+            "displayValue": "Automatique (langue de la page)"
+          },
+          {
+            "value": "fr",
+            "displayValue": "Français"
+          },
+          {
+            "value": "en",
+            "displayValue": "English"
+          }
+        ],
+        "simpleValueType": true,
+        "defaultValue": "auto",
+        "help": "Automatique : français si l'attribut lang de la page commence par « fr », anglais pour toute autre langue. Sans attribut lang : langue du navigateur."
+      },
       {
         "type": "TEXT",
         "name": "textEyebrow",
@@ -307,7 +384,7 @@ ___TEMPLATE_PARAMETERS___
     "displayName": "Configuration avancée (JSON, optionnel)",
     "simpleValueType": true,
     "lineCount": 8,
-    "help": "Objet JSON fusionné en dernier avec la configuration (texts, categories, colors…). Voir le README de 101lab Signal."
+    "help": "Objet JSON fusionné en dernier avec la configuration (texts, categories, colors, translations…). Voir le README de 101lab Signal."
   }
 ]
 
@@ -381,7 +458,7 @@ if (regions.length) {
 if (data.adsDataRedaction) gtagSet('ads_data_redaction', true);
 if (data.urlPassthrough) gtagSet('url_passthrough', true);
 
-// 2. Choix déjà mémorisé : on le réapplique et on n'affiche pas le bandeau.
+// 2. Choix déjà mémorisé : on le réapplique, le bandeau ne s'affiche pas.
 const readStoredState = () => {
   const values = getCookieValues(COOKIE_NAME);
   const parts = values && values.length ? values[0].split('|') : [];
@@ -398,6 +475,10 @@ const buildConfig = () => {
   const config = {
     privacyPolicyUrl: data.privacyPolicyUrl,
     regions: regions,
+    language: data.language || 'auto',
+    widget: data.allowChange !== false,
+    widgetPosition: data.widgetPosition || 'left',
+    widgetMobileBottom: data.widgetMobileBottom ? makeNumber(data.widgetMobileBottom) : 16,
     poweredBy: data.poweredBy !== false,
     colors: {},
     fonts: {},
@@ -436,8 +517,11 @@ const buildConfig = () => {
 };
 
 const stored = readStoredState();
-if (stored) {
-  updateConsentState(stored);
+if (stored) updateConsentState(stored);
+
+// 4. Script : inutile seulement si un choix est mémorisé et que le visiteur ne peut pas le
+//    modifier. Avec un choix mémorisé, il active le bouton de la page de politique, sans bandeau.
+if (stored && data.allowChange === false) {
   data.gtmOnSuccess();
 } else {
   setInWindow('__101labSignalConfig', buildConfig(), true);
@@ -700,4 +784,4 @@ scenarios: []
 
 ___NOTES___
 
-101lab Signal 2.0.2 - le consentement qui fiabilise vos signaux Google et Meta. Script chargé depuis l'adresse canal https://cdn.101-lab.com/signal/2/101lab-signal.min.js (dernière version 2.x, mise à jour automatiquement).
+101lab Signal 2.1.0 - le consentement qui fiabilise vos signaux Google et Meta. Script chargé depuis l'adresse canal https://cdn.101-lab.com/signal/2/101lab-signal.min.js (dernière version 2.x, mise à jour automatiquement).
