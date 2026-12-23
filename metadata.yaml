@@ -1,18 +1,17 @@
 homepage: "https://101-lab.com"
 documentation: "https://github.com/Stojadin-101/101lab-signal-gtm-template#readme"
 versions:
-  # Le SHA est celui du commit qui contient la version de template.tpl à publier.
+  # The SHA is the commit that contains the template.tpl version to publish.
   - sha: 4a6d6db0aa9df1e5961f8e2499a35ede6f48deb2
     changeNotes: |2
-      101lab Signal 2.1.0 : bandeau en français ou en anglais, bouton « Gérer mes cookies » sur la page de politique de confidentialité pour modifier ou retirer son consentement, « Tout refuser » dans les préférences.
       101lab Signal 2.1.0: banner in French or English, "Manage cookies" button on the privacy policy page to change or withdraw consent, "Reject all" in the preferences panel.
   - sha: a3eba110f8b1598352325b1029e23881b6882125
     changeNotes: |2
-      101lab Signal 2.0.2 : le modèle charge l'adresse canal de la version 2 (cdn.101-lab.com/signal/2/). Les prochains correctifs 2.x s'appliqueront sans mise à jour du modèle.
+      101lab Signal 2.0.2: the template loads the version 2 channel URL (cdn.101-lab.com/signal/2/). Future 2.x fixes apply without updating the template.
   - sha: b3443df03b18cc88df7b3dae5dcc432a7868bb28
     changeNotes: |2
-      101lab Signal 2.0.1 : correctif du défilement de l'écran de personnalisation sur les sites qui utilisent une bibliothèque de défilement fluide (Lenis...).
+      101lab Signal 2.0.1: fixes scrolling in the preferences panel on websites that use a smooth scrolling library (Lenis...).
   - sha: a5b4c14619563fd97ea41ad5afe56311d472435f
     changeNotes: |2
-      101lab Signal 2.0.0 : première version publique.
-      Consent Mode v2 par défaut (refusé dans les pays configurés, accordé ailleurs), choix mémorisé réappliqué, bandeau chargé depuis cdn.101-lab.com.
+      101lab Signal 2.0.0: first public version.
+      Consent Mode v2 defaults (denied in the configured countries, granted elsewhere), stored choice reapplied, banner loaded from cdn.101-lab.com.
