@@ -22,7 +22,7 @@ ___INFO___
     "displayName": "101lab",
     "thumbnail": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPoAAAD6CAYAAACI7Fo9AAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAOdEVYdFNvZnR3YXJlAEZpZ21hnrGWYwAACfhJREFUeAHt3W9yE0cax/Gne2zW71Y38OgEMS+2KrFJIU4QY5OqvEOcwHACxAmAE0S8S1UMmBOgVIDNO5QTaLwnYN/FEure7pEcyC6bQNLd0zP+fqoU8yeYKuyfnn66e7pFAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgACUNOx079BKpsxy2e//dFJJy8wG+z35RXZE6R2t5DMrqqeU+7lIb/36b2/8y30hKmVtZaz8LNZMZUum/cnJG2nYbPdgpJW6K5nafvm48Rz9kQ1BJ8z+sb+jN/VXVqmBWshAine/9xHfhfUbgPv/SnHvCLr+A+4TLFzy9w6n1pofxNgT96Y3EbQSQW+xunKf6aHS6iuXzYH/tdClxX2+HeVGBi73R6e7B5X7pYkx5l4bRzoXGUFvIR9wPddHslC3RX9wKB6HUqX771AXxdCFfkzg24Ogt8hvAq4SBvxDlCLwLaIFrTD7fH+gF8VrF7CRSMMhf98q8K9d4LOdLAMVPXt1FV9oFyJXxfPV829ALuxDV92vUd3zQ0XP2GzwTVlX8bxD/o7r4bXWz2dfHu4LskLQM7Uaqi9cyN2SV5v4sBt5ylA+LwQ9Q6d7hzdd3/tccurFP9VqKE/YM0HQM+ND7j6MpQsIezYIekbWve1YuoSwZ4GgZ6KeeDPyrXSRC/vsi4N2TCh2FEHPwGp2fdHunvwPaK3uzna/3hE0gqBnwIV8JG2bXf90PS3Lp/X+fCRH0Bu2HtLelIvAL73Vm3+QGkFvUD1k1/k+Zx2Huj27cmMgSCr7B+Y/Rr25ZLXuHFTsgyfcUtpY0lTzN8aYZ+7LPZUNVcliOf31dzY2SlmaHfeG4/vnq5KihfCHW1wyl5s41CLGQSccPIH/a/bFvl9Kixvy1WkxD+VvZvw7oarca3L+E7/Ep5b2tlLqqsTiH3eda9+yjARJMHRviNbFfYlJqXt11fznkwefUjn7Pz4+KV89GRhrb8nqTSAKrdQRE3PpEPQGzHYPhhJriOyruFLXtl8cj/7K0Lj/6snYbG5ek3hh762rOhIg6A2IdtChD7l/TPTF8UQC6E++q8zm8rL74VQioKqnQ9ATW29zLSUCI8X10JOHflTgKvt1iVPZqeqJEPTElJEjiULd6b/6PkrlrSu7UrckAqp6GgQ9Ib9ufn5aa0jW2h+2Xx4/kIjqdkC5GfzwenIW/t8Ev0XQUzqbRzl5xRozlATMxnIkq8segip0EWmUg3MEPSGtVfh1c2vHqc5oq/t1a4NXdetGOQzf4yLoifhhu/sQ/Oktf9SypHTJ+BYh/I62ueacuYgIeirz+UAC87156hNXV1XdPJLA9Gr7LSIh6IloUcErlm3qNBpdnEhoSlHRIyLoqagIFeuSCR+4j7DekBN6+N7jYIp4CHoC62/goJNN9bC9wSuNjcgzCc0uB4IoCHoKhSklMGulkWr+K2ODb87xd7kLoiDoKSzNQEIrdJRdcB/Nhm8brFIM3SMh6AkopcNXqo23jQZ9PdsftHVQ3T83rzEEPQEVuj8XmTbZn7+nkrB6s8/3S0FwBD2NsENSa/8tGXATcj9LaHqTHXIREPTIYlQoK7bZ/vyctZUEt6RPj4Cgx1dKaFZVkodKQrPdvcSiSQQ9ts0i/Deukhz68ziULQXBEfTYljZ80LWuJAfGVBKYFvV3QXAEPbZuD0UrQSsQ9NhUhKAb1dmhu1s67AuCI+htZBbd7dERBUEHLgCCDlwABB24AAg6cAEQdOACIOhtxIMf+EQEPb5KQtM2l6CXEpgSmQmCI+htZMIfTZULI3k8gts1BD22CPvBs6F1KcF1d9dfkwh6fJWEV0oeSgmvEgRH0GPbCv9IqfuibUsWOvxkXscQ9MjWZ7sFDXsup6VGOfSyww/sNImgp1FJQLmclqoiXBrZf/V9HsdkdQxBTyDCIYqNn5a6vuY4+Om2gigIegoRbjVxvexAmrQsBhKYsnIqiIKgpxDhVpXGrxmOcPuMyeV02w4i6CnEuFWl4WuGtdLh32i0ngiiIOgJ+Jl3N3E1kbB6sys3BtKA2eCbUiJMxDV9zVSXEfREltaEv9XELJup6mfz4H9v09dAdx1BT0UXwW8fdcPnm+vZ76S0VkcSWOPXQHccQU+k/+J4IhJ8l1xP5vq2JDT78tBX81JCU8VEEA1BT8hY80gC00odpazqyshdCc3aio0ycRH0lCIM3yVhVZ/tHgxj7IYzVh4KoiLoCUUavq+qeuSdcn6m3f094au5Zw39eWQEPTFjbYzq1dNF8TTmEF4vFiOJcjOsHfd/OqkEURH01C6ZByJRbkPdKRbFfYngdPfAV/KbEoHROvi8Bf4XQU/MrxVHqur+oZDhv/YOvw1Z2euQKzWSCOq181U7g8gIehPiVfU67HquX//Vnt2/WZzuHdyPFXLPaj0SJEHQGxCzqteUKl3PPvPV+M8E3s+u60Xx2n2ieLP5Vp5RzdPZEDTDV/VF4fveUmJx1dgFfuQCPzbGreFvyfRD20zrof4vsqO1vur+jA939HV5Y5ZJN/pcdAS9IT5wsys3bmlrn0tsSg1d4IeycD333mFl3zvxpj6tZuFehaSj1D1m2tNi6N4gP3RV6fd4ly7cg/OXpD6WytrKbLx9IEiKoDdseWl5Sy7QEceuhbjGU2rpEfSG1RNzSt2Si4Ahe2MIegZWs8/qjnSYb1G2XxyPBI0g6JnYfnn8wM2MdfPhDteXr1sUNISgZ2T7xWO/5NStLaF+8o2+vHEEPTPbLx8PpSthPw85fXnjCHqG6rC3fxg/JeT5IOiZqofxbpZa2umR2VwS8owQ9Iz5WWqj5bq0ap1d3fEjEnryvBD0zPV/fHxiNjevSf59+9RYfblePUB22OveAv3Jd5X7MJztHkzWxzmVkg9XudU9Ap43KnqL9F89Gbthcd9Ym8O22Td+DsH14n1Cnj8qegv5wLsP4/q58fQV3gf8oX8whT68PQh6i70L/Nc7Whm/2cZffFhKeG/cUtkzKYoxh0W0E0HvgPXlB0P/4/oCxPl84Cr9wIrdUaI+k09kRU6tMRPXe0/9lc+Eu/26EfStrcqcnYWfld6S1g1N1xN34/WrVh8ntbFRirI9WdoPnx6jdSVv31ZdX/uuT9oBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA0D7/AUKcTTKevhndAAAAAElFTkSuQmCC"
   },
-  "description": "101lab Signal : le consentement qui fiabilise vos signaux Google et Meta. Pose le Consent Mode v2 par défaut, réapplique le choix mémorisé et affiche le bandeau. Déclencheur : Consent Initialization.",
+  "description": "101lab Signal: consent that keeps your Google and Meta signals reliable. Sets Consent Mode v2 defaults, reapplies the stored choice and shows the banner. Trigger: Consent Initialization.",
   "containerContexts": [
     "WEB"
   ]
@@ -35,9 +35,9 @@ ___TEMPLATE_PARAMETERS___
   {
     "type": "TEXT",
     "name": "privacyPolicyUrl",
-    "displayName": "URL de la politique de confidentialité",
+    "displayName": "Privacy policy URL",
     "simpleValueType": true,
-    "help": "Page du site, ex. /politique-de-confidentialite/. Un bouton « Gérer mes cookies » s'affiche sur cette page, et seulement sur elle (voir l'option « Permettre au visiteur de modifier son choix »).",
+    "help": "Page of your website, e.g. /privacy-policy/. A 'Manage cookies' button appears on this page, and only on this page (see the 'Let visitors change their choice' option).",
     "valueValidators": [
       {
         "type": "NON_EMPTY"
@@ -59,18 +59,18 @@ ___TEMPLATE_PARAMETERS___
       {
         "type": "TEXT",
         "name": "regions",
-        "displayName": "Pays où le bandeau s'affiche (codes ISO à 2 lettres, séparés par des virgules)",
+        "displayName": "Countries where the banner is shown (2-letter ISO codes, separated by commas)",
         "simpleValueType": true,
         "lineCount": 3,
         "defaultValue": "AT, BE, BG, HR, CY, CZ, DK, EE, FI, FR, DE, GR, HU, IE, IT, LV, LT, LU, MT, NL, PL, PT, RO, SK, SI, ES, SE, IS, LI, NO, GB, CH, RS, AX, GF, GP, MQ, RE, YT, MF",
-        "help": "Dans ces pays : consentement refusé par défaut et bandeau affiché. Ailleurs : consentement accordé par défaut et pas de bandeau. Champ vide : refusé et bandeau partout. Par défaut : EEE, Royaume-Uni, Suisse, Serbie et régions de l'UE à code propre. Le script déduit le pays du fuseau horaire du navigateur, Google de l'adresse IP : les deux peuvent parfois diverger (VPN, voyage). Voir le README.",
+        "help": "In these countries: consent denied by default and banner shown. Elsewhere: consent granted by default and no banner. Empty field: denied and banner shown everywhere. Default list: EEA, United Kingdom, Switzerland, Serbia and EU regions with their own code. The script infers the country from the browser time zone, Google from the IP address: the two can sometimes differ (VPN, travel).",
         "valueValidators": [
           {
             "type": "REGEX",
             "args": [
               "^ *([A-Za-z]{2} *(, *[A-Za-z]{2} *)*)?$"
             ],
-            "errorMessage": "Liste de codes pays à 2 lettres séparés par des virgules (ex. FR, BE, CH)."
+            "errorMessage": "List of 2-letter country codes separated by commas (e.g. FR, BE, CH)."
           }
         ]
       },
@@ -80,7 +80,7 @@ ___TEMPLATE_PARAMETERS___
         "displayName": "wait_for_update (ms)",
         "simpleValueType": true,
         "defaultValue": 500,
-        "help": "Délai pendant lequel les balises Google attendent la mise à jour du consentement avant d'envoyer leurs hits.",
+        "help": "How long Google tags wait for the consent update before sending their hits.",
         "valueValidators": [
           {
             "type": "NON_NEGATIVE_NUMBER"
@@ -90,38 +90,38 @@ ___TEMPLATE_PARAMETERS___
       {
         "type": "CHECKBOX",
         "name": "adsDataRedaction",
-        "checkboxText": "Activer ads_data_redaction (masque les identifiants publicitaires si ad_storage est refusé)",
+        "checkboxText": "Enable ads_data_redaction (redacts ad identifiers when ad_storage is denied)",
         "simpleValueType": true,
         "defaultValue": true
       },
       {
         "type": "CHECKBOX",
         "name": "urlPassthrough",
-        "checkboxText": "Activer url_passthrough (transmet gclid/dclid dans les URL sans cookie)",
+        "checkboxText": "Enable url_passthrough (passes gclid/dclid through URLs without cookies)",
         "simpleValueType": true,
         "defaultValue": false
       },
       {
         "type": "CHECKBOX",
         "name": "allowChange",
-        "checkboxText": "Permettre au visiteur de modifier son choix",
+        "checkboxText": "Let visitors change their choice",
         "simpleValueType": true,
         "defaultValue": true,
-        "help": "Affiche un bouton « Gérer mes cookies » en bas de la page de politique de confidentialité, sans rien ajouter au site. Facultatif : un lien vers #101lab-signal, placé où vous voulez (ex. pied de page), ouvre les mêmes préférences. Le script est chargé sur toutes les pages, même quand un choix est mémorisé. Option décochée : ni bouton, ni lien actif après le choix."
+        "help": "Shows a 'Manage cookies' button at the bottom of the privacy policy page, with nothing to add to the website. Optional: a link to #101lab-signal, placed wherever you want (e.g. the footer), opens the same preferences. The script is loaded on every page, even when a choice is stored. If unticked: no button and no working link once a choice has been made."
       },
       {
         "type": "SELECT",
         "name": "widgetPosition",
-        "displayName": "Position du bouton « Gérer mes cookies »",
+        "displayName": "'Manage cookies' button position",
         "macrosInSelect": false,
         "selectItems": [
           {
             "value": "left",
-            "displayValue": "En bas à gauche"
+            "displayValue": "Bottom left"
           },
           {
             "value": "right",
-            "displayValue": "En bas à droite"
+            "displayValue": "Bottom right"
           }
         ],
         "simpleValueType": true,
@@ -137,10 +137,10 @@ ___TEMPLATE_PARAMETERS___
       {
         "type": "TEXT",
         "name": "widgetMobileBottom",
-        "displayName": "Distance du bouton au bas de l'écran sur mobile (px)",
+        "displayName": "Button distance from the bottom of the screen on mobile (px)",
         "simpleValueType": true,
         "defaultValue": 16,
-        "help": "À augmenter si le site affiche une barre fixe en bas de l'écran sur mobile (ex. 90).",
+        "help": "Increase it if your website has a fixed bar at the bottom of the screen on mobile (e.g. 90).",
         "valueValidators": [
           {
             "type": "NON_NEGATIVE_NUMBER"
@@ -159,7 +159,7 @@ ___TEMPLATE_PARAMETERS___
   {
     "type": "GROUP",
     "name": "designGroup",
-    "displayName": "Apparence",
+    "displayName": "Appearance",
     "groupStyle": "ZIPPY_CLOSED",
     "subParams": [
       {
@@ -170,15 +170,15 @@ ___TEMPLATE_PARAMETERS___
         "selectItems": [
           {
             "value": "101lab",
-            "displayValue": "Logo 101lab"
+            "displayValue": "101lab logo"
           },
           {
             "value": "image",
-            "displayValue": "Image du site"
+            "displayValue": "Image from your website"
           },
           {
             "value": "none",
-            "displayValue": "Aucun logo"
+            "displayValue": "No logo"
           }
         ],
         "simpleValueType": true,
@@ -187,7 +187,7 @@ ___TEMPLATE_PARAMETERS___
       {
         "type": "TEXT",
         "name": "logoUrl",
-        "displayName": "URL de l'image du logo (servie depuis le domaine du site)",
+        "displayName": "Logo image URL (served from your website's domain)",
         "simpleValueType": true,
         "enablingConditions": [
           {
@@ -205,7 +205,7 @@ ___TEMPLATE_PARAMETERS___
       {
         "type": "TEXT",
         "name": "logoAlt",
-        "displayName": "Texte alternatif du logo",
+        "displayName": "Logo alternative text",
         "simpleValueType": true,
         "enablingConditions": [
           {
@@ -218,9 +218,9 @@ ___TEMPLATE_PARAMETERS___
       {
         "type": "TEXT",
         "name": "colorAccent",
-        "displayName": "Couleur principale (boutons, interrupteurs)",
+        "displayName": "Main colour (buttons, switches)",
         "simpleValueType": true,
-        "help": "Format #RRGGBB. Vide = #E13B53 (101lab).",
+        "help": "Format: #RRGGBB. Empty = #E13B53 (101lab).",
         "valueValidators": [
           {
             "type": "REGEX",
@@ -233,7 +233,7 @@ ___TEMPLATE_PARAMETERS___
       {
         "type": "TEXT",
         "name": "colorAccentHover",
-        "displayName": "Couleur principale au survol",
+        "displayName": "Main colour on hover",
         "simpleValueType": true,
         "valueValidators": [
           {
@@ -247,7 +247,7 @@ ___TEMPLATE_PARAMETERS___
       {
         "type": "TEXT",
         "name": "colorInk",
-        "displayName": "Couleur des titres",
+        "displayName": "Heading colour",
         "simpleValueType": true,
         "valueValidators": [
           {
@@ -261,13 +261,13 @@ ___TEMPLATE_PARAMETERS___
       {
         "type": "TEXT",
         "name": "fontSans",
-        "displayName": "Police (font-family CSS, déjà chargée par le site)",
+        "displayName": "Font (CSS font-family, already loaded by your website)",
         "simpleValueType": true
       },
       {
         "type": "CHECKBOX",
         "name": "poweredBy",
-        "checkboxText": "Afficher « Powered by 101lab »",
+        "checkboxText": "Show 'Powered by 101lab'",
         "simpleValueType": true,
         "defaultValue": true
       }
@@ -276,19 +276,19 @@ ___TEMPLATE_PARAMETERS___
   {
     "type": "GROUP",
     "name": "textsGroup",
-    "displayName": "Langue et textes principaux",
+    "displayName": "Language and main texts",
     "groupStyle": "ZIPPY_CLOSED",
-    "help": "Champs de texte vides = textes par défaut de la langue affichée. Un texte saisi ici s'affiche dans toutes les langues. Pour un texte par langue : objet « translations » de la configuration avancée.",
+    "help": "Empty text fields = default texts in the displayed language. Text entered here is shown in every language. For different text in each language, use the 'translations' object in the advanced configuration.",
     "subParams": [
       {
         "type": "SELECT",
         "name": "language",
-        "displayName": "Langue du bandeau",
+        "displayName": "Banner language",
         "macrosInSelect": false,
         "selectItems": [
           {
             "value": "auto",
-            "displayValue": "Automatique (langue de la page)"
+            "displayValue": "Automatic (page language)"
           },
           {
             "value": "fr",
@@ -301,24 +301,24 @@ ___TEMPLATE_PARAMETERS___
         ],
         "simpleValueType": true,
         "defaultValue": "auto",
-        "help": "Automatique : français si l'attribut lang de la page commence par « fr », anglais pour toute autre langue. Sans attribut lang : langue du navigateur."
+        "help": "Automatic: French if the page's lang attribute starts with 'fr', English for any other language. Without a lang attribute: the browser language."
       },
       {
         "type": "TEXT",
         "name": "textEyebrow",
-        "displayName": "Surtitre",
+        "displayName": "Eyebrow (small text above the title)",
         "simpleValueType": true
       },
       {
         "type": "TEXT",
         "name": "textTitle",
-        "displayName": "Titre du bandeau",
+        "displayName": "Banner title",
         "simpleValueType": true
       },
       {
         "type": "TEXT",
         "name": "textIntro",
-        "displayName": "Texte d'introduction",
+        "displayName": "Introduction text",
         "simpleValueType": true,
         "lineCount": 3
       }
@@ -327,11 +327,11 @@ ___TEMPLATE_PARAMETERS___
   {
     "type": "SIMPLE_TABLE",
     "name": "services",
-    "displayName": "Cookies et traceurs affichés",
+    "displayName": "Cookies and trackers shown",
     "simpleTableColumns": [
       {
         "defaultValue": "",
-        "displayName": "Nom",
+        "displayName": "Name",
         "name": "name",
         "type": "TEXT",
         "valueValidators": [
@@ -342,21 +342,21 @@ ___TEMPLATE_PARAMETERS___
       },
       {
         "defaultValue": "analytics",
-        "displayName": "Catégorie",
+        "displayName": "Category",
         "name": "category",
         "type": "SELECT",
         "selectItems": [
           {
             "value": "necessary",
-            "displayValue": "Nécessaire"
+            "displayValue": "Necessary"
           },
           {
             "value": "functional",
-            "displayValue": "Fonctionnel"
+            "displayValue": "Functional"
           },
           {
             "value": "analytics",
-            "displayValue": "Analyse"
+            "displayValue": "Analytics"
           },
           {
             "value": "advertising",
@@ -366,7 +366,7 @@ ___TEMPLATE_PARAMETERS___
       },
       {
         "defaultValue": "13",
-        "displayName": "Durée (mois)",
+        "displayName": "Duration (months)",
         "name": "duration",
         "type": "TEXT"
       },
@@ -381,10 +381,10 @@ ___TEMPLATE_PARAMETERS___
   {
     "type": "TEXT",
     "name": "advancedJson",
-    "displayName": "Configuration avancée (JSON, optionnel)",
+    "displayName": "Advanced configuration (JSON, optional)",
     "simpleValueType": true,
     "lineCount": 8,
-    "help": "Objet JSON fusionné en dernier avec la configuration (texts, categories, colors, translations…). Voir le README de 101lab Signal."
+    "help": "JSON object merged last into the configuration (texts, categories, colors, translations...). See the 101lab Signal README."
   }
 ]
 
@@ -392,7 +392,7 @@ ___TEMPLATE_PARAMETERS___
 ___SANDBOXED_JS_FOR_WEB_TEMPLATE___
 
 // 101lab Signal - Consent Mode v2
-// À déclencher sur « Consent Initialization - All Pages ».
+// Trigger: Consent Initialization - All Pages.
 
 const setDefaultConsentState = require('setDefaultConsentState');
 const updateConsentState = require('updateConsentState');
@@ -404,12 +404,12 @@ const makeNumber = require('makeNumber');
 const JSON = require('JSON');
 const logToConsole = require('logToConsole');
 
-// Adresse canal de la version majeure 2 : toujours la dernière version 2.x du script
-// (correctifs sans mise à jour du conteneur). Doit correspondre exactement à la permission
-// « Injecte des scripts ». Une version 3 aura sa propre adresse et un nouveau template.
+// Channel URL of major version 2: always the latest 2.x version of the script (fixes
+// without updating the container). Must match the 'Injects scripts' permission exactly.
+// Version 3 will have its own URL and a new template.
 const SCRIPT_URL = 'https://cdn.101-lab.com/signal/2/101lab-signal.min.js';
 const COOKIE_NAME = '__101labSignalState';
-// Ordre des signaux dans le cookie (voir src/consent.js).
+// Order of the signals in the cookie.
 const COOKIE_ORDER = [
   'ad_storage',
   'ad_user_data',
@@ -420,7 +420,7 @@ const COOKIE_ORDER = [
   'security_storage'
 ];
 
-// Pays où le bandeau s'affiche (champ « regions »), normalisés en majuscules.
+// Countries where the banner is shown ('regions' field), converted to upper case.
 const parseRegions = (value) => {
   const out = [];
   const parts = value ? value.split(',') : [];
@@ -432,10 +432,10 @@ const parseRegions = (value) => {
 };
 const regions = parseRegions(data.regions);
 
-// 1. Valeurs par défaut.
-//    - Pays listés (ou partout si la liste est vide) : tout refusé sauf la sécurité.
-//    - Reste du monde : tout accordé (le script n'y affiche pas de bandeau).
-//    Google applique la valeur régionale en priorité, quel que soit l'ordre des appels.
+// 1. Default values.
+//    - Listed countries (or everywhere if the list is empty): all denied except security.
+//    - Rest of the world: all granted (the script shows no banner there).
+//    Google applies the regional value first, whatever the order of the calls.
 const waitForUpdate = makeNumber(data.waitForUpdate);
 const consentDefaults = (value) => ({
   ad_storage: value,
@@ -458,7 +458,7 @@ if (regions.length) {
 if (data.adsDataRedaction) gtagSet('ads_data_redaction', true);
 if (data.urlPassthrough) gtagSet('url_passthrough', true);
 
-// 2. Choix déjà mémorisé : on le réapplique, le bandeau ne s'affiche pas.
+// 2. Choice already stored: reapply it, the banner is not shown.
 const readStoredState = () => {
   const values = getCookieValues(COOKIE_NAME);
   const parts = values && values.length ? values[0].split('|') : [];
@@ -470,7 +470,7 @@ const readStoredState = () => {
   return state;
 };
 
-// 3. Configuration transmise au script (lue par window.__101labSignalConfig).
+// 3. Configuration passed to the script (through window.__101labSignalConfig).
 const buildConfig = () => {
   const config = {
     privacyPolicyUrl: data.privacyPolicyUrl,
@@ -511,7 +511,7 @@ const buildConfig = () => {
   if (data.advancedJson) {
     const advanced = JSON.parse(data.advancedJson);
     if (advanced) config.advanced = advanced;
-    else logToConsole('101lab Signal : configuration avancée ignorée (JSON invalide).');
+    else logToConsole('101lab Signal: advanced configuration ignored (invalid JSON).');
   }
   return config;
 };
@@ -519,8 +519,8 @@ const buildConfig = () => {
 const stored = readStoredState();
 if (stored) updateConsentState(stored);
 
-// 4. Script : inutile seulement si un choix est mémorisé et que le visiteur ne peut pas le
-//    modifier. Avec un choix mémorisé, il active le bouton de la page de politique, sans bandeau.
+// 4. Script: not needed only when a choice is stored and visitors cannot change it.
+//    With a stored choice, it enables the button on the privacy policy page, without a banner.
 if (stored && data.allowChange === false) {
   data.gtmOnSuccess();
 } else {
@@ -784,4 +784,4 @@ scenarios: []
 
 ___NOTES___
 
-101lab Signal 2.1.0 - le consentement qui fiabilise vos signaux Google et Meta. Script chargé depuis l'adresse canal https://cdn.101-lab.com/signal/2/101lab-signal.min.js (dernière version 2.x, mise à jour automatiquement).
+101lab Signal 2.1.1 - consent that keeps your Google and Meta signals reliable. Script loaded from the channel URL https://cdn.101-lab.com/signal/2/101lab-signal.min.js (latest 2.x version, updated automatically).

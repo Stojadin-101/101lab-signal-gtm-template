@@ -55,25 +55,25 @@ A poorly connected cookie banner distorts your campaigns without anyone noticing
 3. Trigger: **Consent Initialization - All Pages**.
 4. Test in Preview mode before publishing the container.
 
-The banner is available in English and French. The settings in the template are currently labelled in French; the table below translates them.
+The template settings are in English. The banner is available in English and French.
 
 ## Settings
 
-| Setting (label in the template) | What it does |
+| Setting | What it does |
 |---|---|
-| URL de la politique de confidentialité | Privacy policy URL (required). The "Manage cookies" button appears on this page. |
-| Pays où le bandeau s'affiche | Countries where consent is denied by default and the banner is shown (2-letter codes). Leave empty for all countries. |
+| Privacy policy URL | Required. The "Manage cookies" button appears on this page. |
+| Countries where the banner is shown | 2-letter codes. In these countries, consent is denied by default. Leave empty for all countries. |
 | wait_for_update (ms) | How long Google tags wait for the visitor's choice. |
-| Activer ads_data_redaction | Redacts ad identifiers when `ad_storage` is denied. |
-| Activer url_passthrough | Passes gclid/dclid through URLs without cookies. |
-| Permettre au visiteur de modifier son choix | Lets visitors change their choice ("Manage cookies" button and links). |
-| Position du bouton « Gérer mes cookies » | Button position: bottom left (default) or bottom right. |
-| Distance du bouton au bas de l'écran sur mobile (px) | Button distance from the bottom of the screen on mobile. Increase it if your website has a fixed bottom bar. |
-| Apparence | Appearance: logo, colours, font, "Powered by 101lab" link. |
-| Langue du bandeau | Banner language: automatic, French or English. |
-| Surtitre, Titre du bandeau, Texte d'introduction | Banner eyebrow, title and introduction. Leave empty for the default text. |
-| Cookies et traceurs affichés | Cookies shown in the preferences panel: name, category, duration in months, description. |
-| Configuration avancée | Advanced configuration, as JSON. |
+| Enable ads_data_redaction | Redacts ad identifiers when `ad_storage` is denied. |
+| Enable url_passthrough | Passes gclid/dclid through URLs without cookies. |
+| Let visitors change their choice | Turns on the "Manage cookies" button and links. |
+| 'Manage cookies' button position | Bottom left (default) or bottom right. |
+| Button distance from the bottom of the screen on mobile (px) | 16 by default. Increase it if your website has a fixed bottom bar. |
+| Appearance | Logo, colours, font, "Powered by 101lab" link. |
+| Banner language | Automatic, French or English. |
+| Eyebrow, Banner title, Introduction text | Leave empty for the default text. |
+| Cookies and trackers shown | Listed in the preferences panel: name, category, duration in months, description. |
+| Advanced configuration | JSON, for example for different text in each language. |
 
 ## Banner language
 
